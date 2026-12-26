@@ -1,0 +1,150 @@
+<title>Puerto Studios</title>
+<meta name="claude:search" content="Página de lanzamiento del juego Calles Sin Ley, de Puerto Studios. Tiene portada con una calle al atardecer, botón Bajar con barra de progreso, galería de capturas y sección de comentarios. Juego 3D de mundo abierto estilo GTA que se juega en el navegador.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{--bg:#0d0f14;--fg:#f4efe6;--mut:#a9a49a;--acc:#ff5a36;--acc2:#ffb347;--card:#171a22;--line:#2a2f3b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 "Barlow",system-ui,sans-serif;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,.brand{font-family:"Barlow Condensed","Arial Narrow",Impact,sans-serif;text-transform:uppercase;margin:0;line-height:.95}
+.wrap{max-width:1080px;margin:0 auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.brand{font-size:22px;letter-spacing:.12em;font-weight:700}.brand b{color:var(--acc)}
+header span{color:var(--mut);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.hero{position:relative;border-radius:6px;overflow:hidden;min-height:min(78vh,560px);display:flex;align-items:flex-end;background:#222 url(auto.jpg) center/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,120,60,.35),rgba(13,15,20,.15) 40%,rgba(13,15,20,.92)),linear-gradient(90deg,rgba(13,15,20,.7),transparent 60%)}
+.hero .in{position:relative;padding:clamp(18px,4vw,44px);max-width:640px}
+.by{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--acc2);font-weight:600}
+.pres{font-size:15px;color:var(--mut);margin:14px 0 4px;letter-spacing:.1em;text-transform:uppercase}
+h1{font-size:clamp(54px,12vw,120px);font-weight:700;letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--acc)}
+.sub{color:#ddd6c8;margin:14px 0 22px;max-width:46ch}
+.btn{display:inline-block;background:var(--acc);color:#fff;border:0;border-radius:4px;padding:14px 34px;font:700 22px "Barlow Condensed",Impact,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;text-decoration:none}
+.btn:hover{background:#ff7050}.btn:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+.btn.alt{background:transparent;border:2px solid var(--fg);color:var(--fg);margin-left:8px}
+section{padding:54px 0 0}
+h2{font-size:clamp(32px,6vw,48px);letter-spacing:.03em;margin-bottom:6px}
+h2::after{content:"";display:block;width:56px;height:4px;background:var(--acc);margin-top:10px}
+.lead{color:var(--mut);margin:14px 0 22px;max-width:60ch}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.gal button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:4px;overflow:hidden;position:relative}
+.gal img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;transition:transform .3s}
+.gal button:hover img{transform:scale(1.04)}
+.gal span{position:absolute;left:0;bottom:0;right:0;padding:18px 12px 8px;background:linear-gradient(transparent,rgba(0,0,0,.8));text-align:left;font-size:14px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px;list-style:none;padding:0;margin:0}
+.feat li{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px}
+.feat b{display:block;font:700 22px "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--acc2)}
+.feat span{color:var(--mut);font-size:15px}
+form{display:grid;gap:10px;max-width:640px;margin-bottom:22px}
+input,textarea{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:12px;font:inherit;width:100%}
+.cm{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin-bottom:10px;max-width:640px;min-width:0;overflow-wrap:anywhere}
+.cm b{color:var(--acc2)}.cm small{color:var(--mut);margin-left:8px}
+.empty{color:var(--mut);border:1px dashed var(--line);border-radius:6px;padding:18px;max-width:640px}
+.note{color:var(--mut);font-size:13px;margin:0 0 14px}
+footer{margin-top:64px;padding:26px 0 40px;border-top:1px solid var(--line);color:var(--mut);font-size:14px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+/* descarga */
+#dl{position:fixed;inset:0;z-index:50;background:rgba(8,9,12,.94);display:none;overflow:auto;padding:max(16px,env(safe-area-inset-top,0px)) 16px 24px}
+#dl.on{display:block}
+.dlbox{max-width:760px;margin:4vh auto 0;text-align:center}
+.cover{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#222 url(auto.jpg) center/cover;display:flex;align-items:flex-end;justify-content:flex-start;text-align:left}
+.cover::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,120,60,.3),rgba(0,0,0,.85))}
+.cover div{position:relative;padding:18px 22px}.cover h2::after{display:none}.cover h2{font-size:clamp(36px,9vw,70px)}
+.bar{height:12px;background:var(--line);border-radius:6px;overflow:hidden;margin:20px 0 8px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:width .15s}
+#dlt{color:var(--mut);margin:0 0 18px;min-height:1.5em}
+#dlgo{display:none}
+.x{position:absolute;right:14px;top:max(10px,env(safe-area-inset-top,0px));background:none;border:2px solid var(--mut);color:var(--fg);border-radius:50%;width:40px;height:40px;font-size:20px;cursor:pointer}
+#lb{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:16px}
+#lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:4px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap">
+
+<div class="wrap">
+<header><div class="brand">Puerto <b>Studios</b></div><span>Juegos desde el sur</span></header>
+
+<div class="hero"><div class="in">
+ <div class="by">Creado por Puerto Studios</div>
+ <p class="pres">Presentamos</p>
+ <h1>Calles<br><em>sin ley</em></h1>
+ <p class="sub">Una ciudad enorme, islas conectadas por puentes, policía que te busca de verdad y una historia en cinco capítulos. Se juega en el navegador, en compu o celular.</p>
+ <button class="btn" id="bajar" type="button">Bajar</button><a class="btn alt" href="#capturas">Ver fotos</a>
+</div></div>
+
+<section>
+ <h2>Qué vas a encontrar</h2>
+ <p class="lead">Un mundo abierto con todo lo que esperás de un juego de calle.</p>
+ <ul class="feat">
+  <li><b>Mapa gigante</b><span>Ciudad, aeropuertos, puertos y más de veinte islas unidas por puentes y túneles.</span></li>
+  <li><b>Policía que te busca</b><span>Te reconocen por el auto y la ropa. Cambiá de aspecto y perdelos.</span></li>
+  <li><b>Historia en 5 capítulos</b><span>Misiones con escenas, traiciones y un gran golpe final.</span></li>
+  <li><b>Autos, barcos y aviones</b><span>Tuneá, comprá negocios y manejá el celular con apps.</span></li>
+ </ul>
+</section>
+
+<section id="capturas">
+ <h2>Fotos del juego</h2>
+ <p class="lead">Capturas reales, tomadas dentro del juego. Tocá una para verla grande.</p>
+ <div class="gal">
+  <button type="button" data-i="auto.jpg"><img src="auto.jpg" alt="Auto deportivo rojo en un cruce de la ciudad" loading="lazy"><span>Primer auto en el cruce</span></button>
+  <button type="button" data-i="calle.jpg"><img src="calle.jpg" alt="Personaje con el celular en la mano en una esquina" loading="lazy"><span>Esquina con celular</span></button>
+  <button type="button" data-i="playa.jpg"><img src="playa.jpg" alt="Personaje caminando por una avenida con edificios" loading="lazy"><span>Avenida del centro</span></button>
+  <button type="button" data-i="isla.jpg"><img src="isla.jpg" alt="Auto rojo entre edificios altos" loading="lazy"><span>Entre los rascacielos</span></button>
+ </div>
+</section>
+
+<section>
+ <h2>Comentarios</h2>
+ <p class="lead">Contanos qué te pareció el juego.</p>
+ <form id="cf">
+  <input id="cn" placeholder="Tu nombre" maxlength="30" required>
+  <textarea id="ct" rows="3" placeholder="Tu comentario" maxlength="400" required></textarea>
+  <div><button class="btn" type="submit" style="font-size:18px;padding:10px 26px">Comentar</button></div>
+ </form>
+ <p class="note">Por ahora los comentarios se guardan solo en este navegador.</p>
+ <div id="cl"></div>
+</section>
+
+<footer><span>© Puerto Studios · Calles sin ley</span><span>Hecho con ganas, desde el sur.</span></footer>
+</div>
+
+<div id="dl" role="dialog" aria-modal="true" aria-label="Descarga">
+ <button class="x" id="dlx" type="button" aria-label="Cerrar">×</button>
+ <div class="dlbox">
+  <div class="cover"><div><div class="by">Puerto Studios presenta</div><h2>Calles sin ley</h2></div></div>
+  <div class="bar"><i id="dlb"></i></div>
+  <p id="dlt">Preparando…</p>
+  <a class="btn" id="dlgo" href="game.html" target="_blank" rel="noopener">Jugar ahora</a>
+ </div>
+</div>
+<div id="lb"><img alt=""></div>
+
+<script>
+(function(){
+ var dl=document.getElementById('dl'),b=document.getElementById('dlb'),t=document.getElementById('dlt'),go=document.getElementById('dlgo');
+ function fin(){b.style.width='100%';t.textContent='Listo. Ya podés jugar.';go.style.display='inline-block';}
+ document.getElementById('bajar').onclick=function(){
+  dl.classList.add('on');go.style.display='none';b.style.width='0';t.textContent='Descargando juego… 0%';
+  fetch('game.html').then(function(r){
+   var tot=+r.headers.get('content-length')||360000,got=0;
+   if(!r.body||!r.body.getReader)return r.blob();
+   var rd=r.body.getReader();
+   return rd.read().then(function pump(x){if(x.done)return;got+=x.value.length;var p=Math.min(99,Math.round(got*100/tot));b.style.width=p+'%';t.textContent='Descargando juego… '+p+'%';return rd.read().then(pump);});
+  }).then(function(){setTimeout(fin,300);}).catch(function(){fin();});
+ };
+ document.getElementById('dlx').onclick=function(){dl.classList.remove('on');};
+ addEventListener('keydown',function(e){if(e.key==='Escape'){dl.classList.remove('on');lb.classList.remove('on');}});
+ var lb=document.getElementById('lb');
+ document.querySelectorAll('.gal button').forEach(function(x){x.onclick=function(){lb.firstChild.src=x.dataset.i;lb.classList.add('on');};});
+ lb.onclick=function(){lb.classList.remove('on');};
+ /* comentarios (solo en este navegador) */
+ var K='cl_comments',cl=document.getElementById('cl'),list=[];
+ try{list=JSON.parse(localStorage.getItem(K)||'[]');}catch(e){}
+ function esc(s){var d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+ function draw(){cl.innerHTML=list.length?list.map(function(c){return '<div class="cm"><b>'+esc(c.n)+'</b><small>'+esc(c.d)+'</small><div>'+esc(c.t)+'</div></div>';}).join(''):'<div class="empty">Todavía no hay comentarios. Sé el primero en escribir uno.</div>';}
+ document.getElementById('cf').onsubmit=function(e){e.preventDefault();
+  list.unshift({n:document.getElementById('cn').value.trim(),t:document.getElementById('ct').value.trim(),d:new Date().toLocaleDateString('es-UY')});
+  try{localStorage.setItem(K,JSON.stringify(list.slice(0,50)));}catch(x){}
+  e.target.reset();draw();};
+ draw();
+})();
+</script>
